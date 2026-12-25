@@ -1,0 +1,11 @@
+Code,Cause,Response,Reset
+101,Simulated emergency stop,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+102,External fault input,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+103,Pressure outside 0-100 kPa,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+104,Contradictory independent feedback,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+105,Operator STOP during active cleaning,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+106,Selected cell unavailable,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+107,Peer service proof lost,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+108,Shared wash supply unavailable,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+109,Isolation or energized wash proof lost,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"
+110,12 s stage watchdog timeout,Fault lockout; all route commands and pump off; first fault retained,"STOP released, run disabled, causes cleared, route closures confirmed; explicit RESET"

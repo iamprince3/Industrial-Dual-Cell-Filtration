@@ -1,0 +1,26 @@
+Verified simulation mode on Device. No physical I/O communication.
+Application state run
+PASS T01 stopped initialization | run false, owner 0, no output commands | (False, 0, True)
+PASS T02 STOP priority | simultaneous START/STOP does not run | (False, True)
+PASS T03 healthy start / dual service | both product commands proved, no service alarm false | ['INT#0', 'INT#0', 'INT#0', 'TRUE', 'REAL#12', 'REAL#12', 'TRUE', 'TRUE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#0', 'WORD#0', 'TRUE', 'TRUE']
+PASS T04 differential-pressure threshold | 29.9 idle and 30 kPa grants A | (True, 10, 1)
+PASS T05 highest pressure priority | B receives token for 50 kPa vs A 40 | (10, 2)
+PASS T06 equal-pressure arbitration | equal requests alternate from previous grant B to A | (10, 1, 1.0)
+PASS T07 isolate proof gate | selected product command OFF; pump disabled; other cell served | ['INT#10', 'INT#1', 'INT#0', 'TRUE', 'REAL#35', 'REAL#12', 'FALSE', 'TRUE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#0', 'WORD#0', 'FALSE', 'TRUE']
+PASS T08 wash proof gate | wash command true after isolation, pump false until independent feedback | ['INT#20', 'INT#1', 'INT#0', 'TRUE', 'REAL#35', 'REAL#12', 'FALSE', 'TRUE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#0', 'WORD#0', 'FALSE', 'TRUE']
+PASS T09 shared pump/peer continuity | pump on A only and B proved service | ['INT#20', 'INT#1', 'INT#0', 'TRUE', 'REAL#35', 'REAL#12', 'FALSE', 'TRUE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'TRUE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'WORD#0', 'WORD#0', 'FALSE', 'TRUE']
+PASS T10 native wash/settle timers | state30 after approx 6s proved wash then state40 after settle | (6.21, True, True, 40)
+PASS T11 rinse close proof | 4s rinse, held state45 until rinse closed, then state50 | (3.9700000000000002, True, True)
+PASS T12 quality plus clean DP gate | quality false or DP>10 prevents reconnect; both true permit product command | (True, True, True)
+PASS T13 successful cycle count / token release | count advances exactly 1 only after independent service proof | ['INT#0', 'INT#0', 'INT#0', 'TRUE', 'REAL#10', 'REAL#12', 'TRUE', 'TRUE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'TRUE', 'TRUE']
+PASS T14 invalid DP trip | fault103, fail-closed outputs | ['INT#90', 'INT#0', 'INT#103', 'FALSE', 'REAL#-0.1', 'REAL#12', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']
+PASS T15 contradictory feedback trip | fault104, fail-closed output commands | ['INT#90', 'INT#0', 'INT#104', 'FALSE', 'REAL#12', 'REAL#12', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']
+PASS T16 energized proof-loss protection | fault109 drops wash pump | ['INT#90', 'INT#1', 'INT#109', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']
+PASS T17 stage-watchdog timeout | no isolation proof; fault110 near12s | (12.16, 90, 110)
+PASS T18 first fault retention / qualified reset | 101 priority, ack valid, reset blocked until causes cleared; no automatic restart | (True, True, True, True, True, True)
+PASS S19 operator STOP in active wash | 105 and fail-closed outputs | ['INT#90', 'INT#1', 'INT#105', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']
+PASS S20 selected owner unavailable | 106 and fail-closed outputs | ['INT#90', 'INT#1', 'INT#106', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']
+PASS S21 peer-service loss | 107 and fail-closed outputs | ['INT#90', 'INT#1', 'INT#107', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']
+PASS S22 wash supply loss | 108 and fail-closed outputs | ['INT#90', 'INT#1', 'INT#108', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']
+Native simulator stopped and logged out
+Executed 22 passed 22

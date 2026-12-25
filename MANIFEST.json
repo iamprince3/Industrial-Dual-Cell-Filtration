@@ -1,0 +1,124 @@
+{
+  "project": "Dual-cell Automatic Filtration",
+  "native_test_count": 22,
+  "native_pass_count": 22,
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "native_LD_networks": 134,
+  "includes_CODESYS_projectarchive": false,
+  "limitations": [
+    "No physical commissioning",
+    "No independently verified WebVisu browser interaction",
+    "Native Trace configured, native Trace GUI acquisition not separately captured",
+    "Native Alarm Manager history not independently verified",
+    "Native GUI screenshots blocked by unrelated project recovery modal; no recovery action made"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 149,
+      "sha256": "285d5b3aa6de254815a0ffee7b8716a3ab28e03a47b388e9ce855d4fa957e2c0"
+    },
+    {
+      "path": "CODESYS_Project/Dual_Cell_Automatic_Filtration.project",
+      "bytes": 655264,
+      "sha256": "5077281b3189b4ef2afac1ab32c9f9c3c7f3030f3c5480540eac4950ea9a8742"
+    },
+    {
+      "path": "Documentation/Alarm_Matrix.csv",
+      "bytes": 1940,
+      "sha256": "8f694d42af93d0ca70d4cb2b1f029cbd9d60322e2232da87bf6bbb0918143aa3"
+    },
+    {
+      "path": "Documentation/Dual_Cell_Filtration_Native_Technical_Report.pdf",
+      "bytes": 109882,
+      "sha256": "09ba4063a42636589e5d62ddb9ed839f7b888f3f7bdd704e295cc5696b99e608"
+    },
+    {
+      "path": "Documentation/Native_Ladder_Network_Register.csv",
+      "bytes": 5045,
+      "sha256": "44ba4a18526f1191ec26c18a50874b12f8891baf6272fe3c4f45091bf6b0cd4f"
+    },
+    {
+      "path": "Documentation/Native_Observed_Cycle_Trace.png",
+      "bytes": 68859,
+      "sha256": "b7403f77ef2ea527c293211b7a174d53eda066b41ec0f3dfc300226a21030bfb"
+    },
+    {
+      "path": "Documentation/PLC_Variables.csv",
+      "bytes": 4353,
+      "sha256": "457b66c8f975771298ba3dfced7c3991afd6151667beb3d31367f0cec20df4a0"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1090,
+      "sha256": "d1091fec394cfbee01a9ee3a7dd7eee2da09c6470466abb426767b6fd94ff804"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 968,
+      "sha256": "f692393d8bb5b08a4863063e9b87ca6d40469a490c56cd33570424cc4d452eec"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6958,
+      "sha256": "036978616a34c8e6072dd247f7e9048ff2480621a5cdf0a7832da7a8f41b76cd"
+    },
+    {
+      "path": "Source/GVL_Filter.var",
+      "bytes": 1478,
+      "sha256": "59585511635ea57d66558dfe1ab95dc5dc5122f091eb19ea1167bdb47fab8a65"
+    },
+    {
+      "path": "Source/Native_Export.plcopen.xml",
+      "bytes": 456018,
+      "sha256": "bf4620d4e59e5142249d3b6822b3aaafbbab9773a645e197179033236883dc15"
+    },
+    {
+      "path": "Source/Native_Import.plcopen.xml",
+      "bytes": 289149,
+      "sha256": "bb25d3c4f4539046b75c05202eb081feb3b25e237517778d6d257de39cd82d1a"
+    },
+    {
+      "path": "Testing/Native_Build_Attempt01.log",
+      "bytes": 518,
+      "sha256": "6973f4c2494ec7bb0fd5229869c1bfcdcce56e21fa48840bd9d83e44c1b13266"
+    },
+    {
+      "path": "Testing/Native_Build_Attempt02.log",
+      "bytes": 971,
+      "sha256": "acaf481d4c669edd735e4a4703545f6096df5e9b508ffb4e50c215302fb63459"
+    },
+    {
+      "path": "Testing/Native_Build_Verified_Zero_Errors.log",
+      "bytes": 789,
+      "sha256": "309b492fb0328bf60bb5435ac6ecf5952813f83f1b9283cf9072b082a0de0103"
+    },
+    {
+      "path": "Testing/Native_Functional_Tests.json",
+      "bytes": 6921,
+      "sha256": "feacd8dd8051d67004cc66481284b34460f8ca96b6950083eda08ebff68d2c03"
+    },
+    {
+      "path": "Testing/Native_Functional_Tests.log",
+      "bytes": 4972,
+      "sha256": "07cf39f07d4ca718091df1654cea1281086adc5b5c0cd7ef2322bb12a200a381"
+    },
+    {
+      "path": "Testing/Native_Simulator_Trace.csv",
+      "bytes": 21223,
+      "sha256": "80dd2b022678064fba4a9ed5a187e0ea1ef7d0362b9abbfa45efc1788315b5e5"
+    },
+    {
+      "path": "Testing/Test_Native_Simulator.py",
+      "bytes": 11213,
+      "sha256": "3022d012ca5d93e3b41bedf570da9a761d014b235d45d241aaab7372712f9f4f"
+    }
+  ],
+  "public_release_note": "Full archive omitted due to bundled third-party compiled libraries; download dependencies separately. Exact tested .project provided. No independently executed fresh native restore."
+}

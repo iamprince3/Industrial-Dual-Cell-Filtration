@@ -1,0 +1,140 @@
+Identifier,IEC type,Scope / initialization
+xStartPulse,BOOL,Local
+xResetPulse,BOOL,Local
+xReqEdgeA,BOOL,Local
+xReqEdgeB,BOOL,Local
+xS0,BOOL,Local
+xS10,BOOL,Local
+xS20,BOOL,Local
+xS30,BOOL,Local
+xS40,BOOL,Local
+xS45,BOOL,Local
+xS50,BOOL,Local
+xS90,BOOL,Local
+xOwnA,BOOL,Local
+xOwnB,BOOL,Local
+xActive,BOOL,Local
+xStageChanged,BOOL,Local
+xDpAHigh,BOOL,Local
+xDpBHigh,BOOL,Local
+xDpAInvalidLo,BOOL,Local
+xDpAInvalidHi,BOOL,Local
+xDpBInvalidLo,BOOL,Local
+xDpBInvalidHi,BOOL,Local
+xAHighTrip,BOOL,Local
+xBHighTrip,BOOL,Local
+xALow,BOOL,Local
+xBLow,BOOL,Local
+xInvalidDP,BOOL,Local
+xEligA,BOOL,Local
+xEligB,BOOL,Local
+xContradiction,BOOL,Local
+xRouteClear,BOOL,Local
+xOwnerIsolation,BOOL,Local
+xOwnerAvailable,BOOL,Local
+xPeerProved,BOOL,Local
+xOwnerWashProof,BOOL,Local
+xOwnerRinseProof,BOOL,Local
+xOwnerQuality,BOOL,Local
+xOwnerLow,BOOL,Local
+xOwnerServiceProof,BOOL,Local
+xIsolationClosed,BOOL,Local
+xWashEnable,BOOL,Local
+xSettleEnable,BOOL,Local
+xRinseEnable,BOOL,Local
+xWatchdogEnable,BOOL,Local
+xWashDone,BOOL,Local
+xSettleDone,BOOL,Local
+xRinseDone,BOOL,Local
+xWatchdogDone,BOOL,Local
+xTrip101,BOOL,Local
+xTrip102,BOOL,Local
+xTrip103,BOOL,Local
+xTrip104,BOOL,Local
+xTrip105,BOOL,Local
+xTrip106,BOOL,Local
+xTrip107,BOOL,Local
+xTrip108,BOOL,Local
+xTrip109,BOOL,Local
+xTrip110,BOOL,Local
+xTripNow,BOOL,Local
+xResetAllowed,BOOL,Local
+xResetQualified,BOOL,Local
+xPreferA,BOOL,Local
+xAgtB,BOOL,Local
+xDPtie,BOOL,Local
+xLastA,BOOL,Local
+xPossibleA,BOOL,Local
+xPossibleB,BOOL,Local
+xGrantA,BOOL,Local
+xGrantB,BOOL,Local
+xCountA,BOOL,Local
+xCountB,BOOL,Local
+xCountFullA,BOOL,Local
+xCountFullB,BOOL,Local
+xWasPump,BOOL,Local
+xCanStart,BOOL,Local
+xAckPulse,BOOL,Local
+xHeartbeat,BOOL,Local
+iPrevState,INT,Local
+tStart,R_TRIG,Local
+tReset,R_TRIG,Local
+tReqA,R_TRIG,Local
+tReqB,R_TRIG,Local
+tAck,R_TRIG,Local
+tWash,TON,Local
+tSettle,TON,Local
+tRinse,TON,Local
+tWatchdog,TON,Local
+ctuA,CTU,Local
+ctuB,CTU,Local
+tWashElapsed,TIME,Local
+tSettleElapsed,TIME,Local
+tRinseElapsed,TIME,Local
+tWatchdogElapsed,TIME,Local
+GVL_Filter.xStart,BOOL,Global; initial FALSE
+GVL_Filter.xStop,BOOL,Global; initial FALSE
+GVL_Filter.xReset,BOOL,Global; initial FALSE
+GVL_Filter.xEmergencyStop,BOOL,Global; initial FALSE
+GVL_Filter.xExternalFault,BOOL,Global; initial FALSE
+GVL_Filter.xManualRequestA,BOOL,Global; initial FALSE
+GVL_Filter.xManualRequestB,BOOL,Global; initial FALSE
+GVL_Filter.rDpA,REAL,Global; initial 12.0
+GVL_Filter.rDpB,REAL,Global; initial 12.0
+GVL_Filter.xAvailableA,BOOL,Global; initial TRUE
+GVL_Filter.xAvailableB,BOOL,Global; initial TRUE
+GVL_Filter.xWashSupply,BOOL,Global; initial TRUE
+GVL_Filter.xServiceProofA,BOOL,Global; initial TRUE
+GVL_Filter.xServiceProofB,BOOL,Global; initial TRUE
+GVL_Filter.xIsolationProofA,BOOL,Global; initial FALSE
+GVL_Filter.xIsolationProofB,BOOL,Global; initial FALSE
+GVL_Filter.xWashProofA,BOOL,Global; initial FALSE
+GVL_Filter.xWashProofB,BOOL,Global; initial FALSE
+GVL_Filter.xRinseProofA,BOOL,Global; initial FALSE
+GVL_Filter.xRinseProofB,BOOL,Global; initial FALSE
+GVL_Filter.xQualityA,BOOL,Global; initial TRUE
+GVL_Filter.xQualityB,BOOL,Global; initial TRUE
+GVL_Filter.xRun,BOOL,Global; initial FALSE
+GVL_Filter.iState,INT,Global; initial 0
+GVL_Filter.iOwner,INT,Global; initial 0
+GVL_Filter.iLastGrant,INT,Global; initial 0
+GVL_Filter.xPendingA,BOOL,Global; initial FALSE
+GVL_Filter.xPendingB,BOOL,Global; initial FALSE
+GVL_Filter.iFaultCode,INT,Global; initial 0
+GVL_Filter.xFault,BOOL,Global; initial FALSE
+GVL_Filter.xServiceCmdA,BOOL,Global; initial FALSE
+GVL_Filter.xServiceCmdB,BOOL,Global; initial FALSE
+GVL_Filter.xWashCmdA,BOOL,Global; initial FALSE
+GVL_Filter.xWashCmdB,BOOL,Global; initial FALSE
+GVL_Filter.xRinseCmdA,BOOL,Global; initial FALSE
+GVL_Filter.xRinseCmdB,BOOL,Global; initial FALSE
+GVL_Filter.xPumpCmd,BOOL,Global; initial FALSE
+GVL_Filter.wCyclesA,WORD,Global; initial 0
+GVL_Filter.wCyclesB,WORD,Global; initial 0
+GVL_Filter.xDegraded,BOOL,Global; initial FALSE
+GVL_Filter.xNoService,BOOL,Global; initial TRUE
+GVL_Filter.xProvedServiceA,BOOL,Global; initial FALSE
+GVL_Filter.xProvedServiceB,BOOL,Global; initial FALSE
+GVL_Filter.xAck,BOOL,Global; initial FALSE
+GVL_Filter.xAlarmAck,BOOL,Global; initial FALSE
+GVL_Filter.xAlive,BOOL,Global; initial FALSE

@@ -1,0 +1,135 @@
+Native network,Title
+1,Snapshot state 0
+2,Snapshot state 10
+3,Snapshot state 20
+4,Snapshot state 30
+5,Snapshot state 40
+6,Snapshot state 45
+7,Snapshot state 50
+8,Snapshot state 90
+9,Owner A
+10,Owner B
+11,Active cleaning stage
+12,Stage changed compared with prior scan
+13,Remember committed state for watchdog baseline
+14,Start rising edge
+15,Reset rising edge
+16,Manual A request rising edge
+17,Manual B request rising edge
+18,Alarm acknowledgement rising edge
+19,A differential pressure cleaning threshold >=30 kPa
+20,A pressure below valid range
+21,A pressure above valid range
+22,A service inhibit >=65 kPa
+23,A return gate <=10 kPa
+24,B differential pressure cleaning threshold >=30 kPa
+25,B pressure below valid range
+26,B pressure above valid range
+27,B service inhibit >=65 kPa
+28,B return gate <=10 kPa
+29,Any invalid pressure input
+30,A service eligibility
+31,B service eligibility
+32,Contradictory independent feedback
+33,All wash and rinse feedback routes closed
+34,"No stop or fault conditions, valid start permissive"
+35,Run latch; stop dominates and reset never starts
+36,"A request latch, eligible while not selected"
+37,"B request latch, eligible while not selected"
+38,Owner isolated and product feedback closed
+39,Selected owner availability
+40,Peer service independently proven
+41,Selected wash feedback
+42,Selected rinse feedback
+43,Selected quality gate
+44,Selected clean differential pressure
+45,Selected service feedback
+46,Independent isolation plus all regeneration routes closed
+47,Proved backwash permissive
+48,Settling timer only with proven isolation
+49,Rinse timer only with proved rinse path
+50,Stage watchdog resets once for each new committed stage
+51,Backwash 6 seconds
+52,Settle 2 seconds
+53,Rinse 4 seconds
+54,Stage timeout 12 seconds
+55,Trip 101 simulated E-stop
+56,Trip 102 external fault
+57,Trip 103 invalid pressure while running or active
+58,Trip 104 contradictory feedback while running or active
+59,Trip 105 STOP during active regeneration
+60,Trip 106 selected owner unavailable
+61,Trip 107 peer service lost
+62,Trip 108 unavailable shared wash supply
+63,Trip 109 isolation/proved energized wash loss
+64,Trip 110 stage timeout
+65,Any new or continuing trip
+66,"Reset eligibility: released STOP, stopped system, clear causes and no wash/rinse proof"
+67,Qualified reset edge
+68,Record first fault priority 110
+69,Record first fault priority 109
+70,Record first fault priority 108
+71,Record first fault priority 107
+72,Record first fault priority 106
+73,Record first fault priority 105
+74,Record first fault priority 104
+75,Record first fault priority 103
+76,Record first fault priority 102
+77,Record first fault priority 101
+78,Fault latch with reset dominance only when qualified
+79,Reset fault code
+80,Drop run on fault
+81,Compare requested cell differential pressure
+82,Equal differential pressure
+83,Previous grant was A
+84,Prefer greatest DP and alternate equal request
+85,A candidate requires B independently serving
+86,B candidate requires A independently serving
+87,Grant exclusive token A
+88,Grant exclusive token B
+89,A successful completion gate
+90,B successful completion gate
+91,A successful-cycle counter
+92,B successful-cycle counter
+93,Grant owner A
+94,Retain last grant A
+95,Clear accepted request A
+96,Grant owner B
+97,Retain last grant B
+98,Clear accepted request B
+99,SERVICE to ISOLATE
+100,ISOLATE to BACKWASH only with independent proof
+101,BACKWASH to SETTLE after six seconds proved wash
+102,SETTLE to RINSE after two seconds isolation
+103,RINSE to CLOSE RINSE after four seconds
+104,CLOSE RINSE to RECONNECT after independent route closure
+105,Successful completion returns to SERVICE
+106,Successful completion releases token
+107,Fault lockout is final transition priority
+108,"Qualified reset returns to SERVICE state, not running"
+109,Qualified reset releases token
+110,Snapshot state 0
+111,Snapshot state 10
+112,Snapshot state 20
+113,Snapshot state 30
+114,Snapshot state 40
+115,Snapshot state 45
+116,Snapshot state 50
+117,Snapshot state 90
+118,Owner A
+119,Owner B
+120,"A product route command, peer remains serving; owner reconnect requires quality gate"
+121,A wash command requires isolation and independently clear other routes
+122,A rinse command requires isolation and independently clear wash routes
+123,"B product route command, peer remains serving; owner reconnect requires quality gate"
+124,B wash command requires isolation and independently clear other routes
+125,B rinse command requires isolation and independently clear wash routes
+126,"Shared wash pump requires matching route command and independent feedback, never both"
+127,A proved production service
+128,B proved production service
+129,Degraded service exactly one proved cell
+130,No service available
+131,Alarm acknowledgement latch resets when fault clears
+132,Store prior pump command for feedback-loss diagnostic
+133,PLC cyclic heartbeat
+134,Visible cyclic execution

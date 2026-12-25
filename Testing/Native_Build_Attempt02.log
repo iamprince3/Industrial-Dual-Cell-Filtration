@@ -1,0 +1,24 @@
+OPENED D:\Project\Dual_Cell_Filtration\Dual_Cell_Automatic_Filtration.project
+TASK t#20ms <_3S.CoDeSys.ScriptDriverProjects.ScriptPouObjectList object at 0x000000000000006C [_3S.CoDeSys.ScriptDriverProjects.ScriptPouObjectList]>
+IMPORT SUCCESS: PRG_Filter
+TASK interval now 100
+Native HMI elements: 77
+Trace unavailable add() takes no arguments (1 given)
+NATIVE PROJECT SAVED BEFORE BUILD
+CATEGORY Offline Help
+No Offline Help installed
+CATEGORY Build
+------ Build started: Application: Device.Sim.Device.Application -------
+Typify code...
+Identifier 'PLC_PRG' not defined
+Program name, function or function block instance expected instead of 'PLC_PRG'
+Block has too many outputs
+Block has too many outputs
+Block has too many outputs
+Block has too many outputs
+Compile complete -- 6 errors, 0 warnings
+CATEGORY Additional code checks
+Additional code checks ...
+Additional code checks complete -- 0 errors
+PROJECT SAVED AFTER BUILD
+Archive created

@@ -1,0 +1,7 @@
+OPENED D:\Project\Dual_Cell_Filtration\Dual_Cell_Automatic_Filtration.project
+TASK t#20ms <_3S.CoDeSys.ScriptDriverProjects.ScriptPouObjectList object at 0x000000000000006C [_3S.CoDeSys.ScriptDriverProjects.ScriptPouObjectList]>
+Traceback (most recent call last):
+  File "D:\Project\Dual_Cell_Filtration\Build_Native.py", line 35, in <module>
+    gvl.textual_declaration.text=open(os.path.join(root,"GVL_Filter.var")).read()
+AttributeError: can't assign to read-only property text of type 'ScriptTextDocument'
+

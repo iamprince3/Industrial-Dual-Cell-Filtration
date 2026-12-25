@@ -1,0 +1,140 @@
+{
+  "elapsed_s": 174.87795257568359, 
+  "passed": 22, 
+  "execution": "CODESYS built-in simulation", 
+  "results": [
+    {
+      "expected": "run false, owner 0, no output commands", 
+      "observed": "(False, 0, True)", 
+      "id": "T01 stopped initialization", 
+      "pass": true
+    }, 
+    {
+      "expected": "simultaneous START/STOP does not run", 
+      "observed": "(False, True)", 
+      "id": "T02 STOP priority", 
+      "pass": true
+    }, 
+    {
+      "expected": "both product commands proved, no service alarm false", 
+      "observed": "['INT#0', 'INT#0', 'INT#0', 'TRUE', 'REAL#12', 'REAL#12', 'TRUE', 'TRUE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#0', 'WORD#0', 'TRUE', 'TRUE']", 
+      "id": "T03 healthy start / dual service", 
+      "pass": true
+    }, 
+    {
+      "expected": "29.9 idle and 30 kPa grants A", 
+      "observed": "(True, 10, 1)", 
+      "id": "T04 differential-pressure threshold", 
+      "pass": true
+    }, 
+    {
+      "expected": "B receives token for 50 kPa vs A 40", 
+      "observed": "(10, 2)", 
+      "id": "T05 highest pressure priority", 
+      "pass": true
+    }, 
+    {
+      "expected": "equal requests alternate from previous grant B to A", 
+      "observed": "(10, 1, 1.0)", 
+      "id": "T06 equal-pressure arbitration", 
+      "pass": true
+    }, 
+    {
+      "expected": "selected product command OFF; pump disabled; other cell served", 
+      "observed": "['INT#10', 'INT#1', 'INT#0', 'TRUE', 'REAL#35', 'REAL#12', 'FALSE', 'TRUE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#0', 'WORD#0', 'FALSE', 'TRUE']", 
+      "id": "T07 isolate proof gate", 
+      "pass": true
+    }, 
+    {
+      "expected": "wash command true after isolation, pump false until independent feedback", 
+      "observed": "['INT#20', 'INT#1', 'INT#0', 'TRUE', 'REAL#35', 'REAL#12', 'FALSE', 'TRUE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#0', 'WORD#0', 'FALSE', 'TRUE']", 
+      "id": "T08 wash proof gate", 
+      "pass": true
+    }, 
+    {
+      "expected": "pump on A only and B proved service", 
+      "observed": "['INT#20', 'INT#1', 'INT#0', 'TRUE', 'REAL#35', 'REAL#12', 'FALSE', 'TRUE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'TRUE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'WORD#0', 'WORD#0', 'FALSE', 'TRUE']", 
+      "id": "T09 shared pump/peer continuity", 
+      "pass": true
+    }, 
+    {
+      "expected": "state30 after approx 6s proved wash then state40 after settle", 
+      "observed": "(6.21, True, True, 40)", 
+      "id": "T10 native wash/settle timers", 
+      "pass": true
+    }, 
+    {
+      "expected": "4s rinse, held state45 until rinse closed, then state50", 
+      "observed": "(3.9700000000000002, True, True)", 
+      "id": "T11 rinse close proof", 
+      "pass": true
+    }, 
+    {
+      "expected": "quality false or DP>10 prevents reconnect; both true permit product command", 
+      "observed": "(True, True, True)", 
+      "id": "T12 quality plus clean DP gate", 
+      "pass": true
+    }, 
+    {
+      "expected": "count advances exactly 1 only after independent service proof", 
+      "observed": "['INT#0', 'INT#0', 'INT#0', 'TRUE', 'REAL#10', 'REAL#12', 'TRUE', 'TRUE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'TRUE', 'TRUE']", 
+      "id": "T13 successful cycle count / token release", 
+      "pass": true
+    }, 
+    {
+      "expected": "fault103, fail-closed outputs", 
+      "observed": "['INT#90', 'INT#0', 'INT#103', 'FALSE', 'REAL#-0.1', 'REAL#12', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']", 
+      "id": "T14 invalid DP trip", 
+      "pass": true
+    }, 
+    {
+      "expected": "fault104, fail-closed output commands", 
+      "observed": "['INT#90', 'INT#0', 'INT#104', 'FALSE', 'REAL#12', 'REAL#12', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']", 
+      "id": "T15 contradictory feedback trip", 
+      "pass": true
+    }, 
+    {
+      "expected": "fault109 drops wash pump", 
+      "observed": "['INT#90', 'INT#1', 'INT#109', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']", 
+      "id": "T16 energized proof-loss protection", 
+      "pass": true
+    }, 
+    {
+      "expected": "no isolation proof; fault110 near12s", 
+      "observed": "(12.16, 90, 110)", 
+      "id": "T17 stage-watchdog timeout", 
+      "pass": true
+    }, 
+    {
+      "expected": "101 priority, ack valid, reset blocked until causes cleared; no automatic restart", 
+      "observed": "(True, True, True, True, True, True)", 
+      "id": "T18 first fault retention / qualified reset", 
+      "pass": true
+    }, 
+    {
+      "expected": "105 and fail-closed outputs", 
+      "observed": "['INT#90', 'INT#1', 'INT#105', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']", 
+      "id": "S19 operator STOP in active wash", 
+      "pass": true
+    }, 
+    {
+      "expected": "106 and fail-closed outputs", 
+      "observed": "['INT#90', 'INT#1', 'INT#106', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']", 
+      "id": "S20 selected owner unavailable", 
+      "pass": true
+    }, 
+    {
+      "expected": "107 and fail-closed outputs", 
+      "observed": "['INT#90', 'INT#1', 'INT#107', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']", 
+      "id": "S21 peer-service loss", 
+      "pass": true
+    }, 
+    {
+      "expected": "108 and fail-closed outputs", 
+      "observed": "['INT#90', 'INT#1', 'INT#108', 'FALSE', 'REAL#35', 'REAL#12', 'FALSE', 'FALSE', 'FALSE', 'TRUE', 'TRUE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'FALSE', 'WORD#1', 'WORD#0', 'FALSE', 'FALSE']", 
+      "id": "S22 wash supply loss", 
+      "pass": true
+    }
+  ], 
+  "executed": 22
+}

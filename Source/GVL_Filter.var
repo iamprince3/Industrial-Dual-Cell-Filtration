@@ -1,0 +1,50 @@
+{attribute 'qualified_only'}
+VAR_GLOBAL
+    xStart : BOOL := FALSE;
+    xStop : BOOL := FALSE;
+    xReset : BOOL := FALSE;
+    xEmergencyStop : BOOL := FALSE;
+    xExternalFault : BOOL := FALSE;
+    xManualRequestA : BOOL := FALSE;
+    xManualRequestB : BOOL := FALSE;
+    rDpA : REAL := 12.0;
+    rDpB : REAL := 12.0;
+    xAvailableA : BOOL := TRUE;
+    xAvailableB : BOOL := TRUE;
+    xWashSupply : BOOL := TRUE;
+    xServiceProofA : BOOL := TRUE;
+    xServiceProofB : BOOL := TRUE;
+    xIsolationProofA : BOOL := FALSE;
+    xIsolationProofB : BOOL := FALSE;
+    xWashProofA : BOOL := FALSE;
+    xWashProofB : BOOL := FALSE;
+    xRinseProofA : BOOL := FALSE;
+    xRinseProofB : BOOL := FALSE;
+    xQualityA : BOOL := TRUE;
+    xQualityB : BOOL := TRUE;
+    xRun : BOOL := FALSE;
+    iState : INT := 0;
+    iOwner : INT := 0;
+    iLastGrant : INT := 0;
+    xPendingA : BOOL := FALSE;
+    xPendingB : BOOL := FALSE;
+    iFaultCode : INT := 0;
+    xFault : BOOL := FALSE;
+    xServiceCmdA : BOOL := FALSE;
+    xServiceCmdB : BOOL := FALSE;
+    xWashCmdA : BOOL := FALSE;
+    xWashCmdB : BOOL := FALSE;
+    xRinseCmdA : BOOL := FALSE;
+    xRinseCmdB : BOOL := FALSE;
+    xPumpCmd : BOOL := FALSE;
+    wCyclesA : WORD := 0;
+    wCyclesB : WORD := 0;
+    xDegraded : BOOL := FALSE;
+    xNoService : BOOL := TRUE;
+    xProvedServiceA : BOOL := FALSE;
+    xProvedServiceB : BOOL := FALSE;
+    xAck : BOOL := FALSE;
+    xAlarmAck : BOOL := FALSE;
+    xAlive : BOOL := FALSE;
+END_VAR
+
