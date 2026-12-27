@@ -94,3 +94,9 @@ The chart above is based on actual recorded native simulator samples; native edi
 ## License
 
 Original PLC source and independently authored simulation logic are available under [MIT](LICENSE). Third-party CODESYS software, device descriptions, compiled libraries, trademarks and other third-party materials retain their applicable rights and licenses. No vendor software is included or relicensed.
+
+## Technical report and new-PC SOP (v1.0)
+
+[Technical report & SOP (PDF)](Documentation/SOP_v1.0/Industrial-Dual-Cell-Filtration_Technical_Report_and_SOP_v1.0.pdf) · [GitHub-readable SOP and Mermaid flowchart](Documentation/SOP_v1.0/Industrial-Dual-Cell-Filtration_Technical_Report_and_SOP_v1.0.md) · [Supplement SHA-256 checksums](Documentation/SOP_v1.0/SHA256SUMS.txt).
+
+The revised documentation uses recorded repository evidence, distinguishes historical and native/browser simulation results, and does not claim a fresh runtime or physical deployment. Existing engineering reports and restore artifacts remain unchanged.

@@ -55,6 +55,21 @@
       "sha256": "457b66c8f975771298ba3dfced7c3991afd6151667beb3d31367f0cec20df4a0"
     },
     {
+      "path": "Documentation/SOP_v1.0/Industrial-Dual-Cell-Filtration_Technical_Report_and_SOP_v1.0.md",
+      "bytes": 14462,
+      "sha256": "36127702bc6a7b85155dc3443bc3f3f9c9a9671f511758e1d7c35b06e068fb01"
+    },
+    {
+      "path": "Documentation/SOP_v1.0/Industrial-Dual-Cell-Filtration_Technical_Report_and_SOP_v1.0.pdf",
+      "bytes": 489287,
+      "sha256": "22a985789daf0d9b145b2f88f3a8e5c83e39035e71367f9e91fc5187afb74e6d"
+    },
+    {
+      "path": "Documentation/SOP_v1.0/SHA256SUMS.txt",
+      "bytes": 263,
+      "sha256": "de27871fc61a7caaf9afee1a5c80a246e7042c1c725c1646929413de7886271c"
+    },
+    {
       "path": "LICENSE",
       "bytes": 1090,
       "sha256": "d1091fec394cfbee01a9ee3a7dd7eee2da09c6470466abb426767b6fd94ff804"
@@ -66,8 +81,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6958,
-      "sha256": "036978616a34c8e6072dd247f7e9048ff2480621a5cdf0a7832da7a8f41b76cd"
+      "bytes": 7593,
+      "sha256": "4972d7016ebb8b9471e0ad44b952df48a4858cde64f69f4d145080e802326f2a"
     },
     {
       "path": "Source/GVL_Filter.var",
