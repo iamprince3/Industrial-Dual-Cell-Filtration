@@ -11,7 +11,7 @@
     "No independently verified WebVisu browser interaction",
     "Native Trace configured, native Trace GUI acquisition not separately captured",
     "Native Alarm Manager history not independently verified",
-    "Native GUI screenshots blocked by unrelated project recovery modal; no recovery action made"
+    "Four native GUI captures recorded 2026-12-28; focused START/E-STOP observations are separate from the historical 22-case test suite."
   ],
   "files": [
     {
@@ -38,6 +38,26 @@
       "path": "Documentation/Dual_Cell_Filtration_Native_Technical_Report.pdf",
       "bytes": 109882,
       "sha256": "09ba4063a42636589e5d62ddb9ed839f7b888f3f7bdd704e295cc5696b99e608"
+    },
+    {
+      "path": "Documentation/Native_GUI_Evidence/Native_HMI_Estop_101.jpg",
+      "bytes": 264100,
+      "sha256": "103ca89b41be4b2850bb5eeb2214c55de079a6ad6b6155297cd452e83e145234"
+    },
+    {
+      "path": "Documentation/Native_GUI_Evidence/Native_HMI_Healthy_Run.jpg",
+      "bytes": 263356,
+      "sha256": "259623b90d4da1b48ebdeeee2a21504093352ba81a3d90d6a2149f517cd32823"
+    },
+    {
+      "path": "Documentation/Native_GUI_Evidence/Native_Ladder_01.jpg",
+      "bytes": 145341,
+      "sha256": "1a0557ee584cf1574976c9fd3b50bae7c9c0e87593607d8c6392e3757676666b"
+    },
+    {
+      "path": "Documentation/Native_GUI_Evidence/Native_Ladder_Interlocks.jpg",
+      "bytes": 173383,
+      "sha256": "192c115c0a3c3df0a34753ece70b6fb25d5b55bb7644999dc5ae763ecc1787be"
     },
     {
       "path": "Documentation/Native_Ladder_Network_Register.csv",
@@ -81,8 +101,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8302,
-      "sha256": "7a509a154a4f9a08f973f5bfba80c4d532dc8e6bc3af2876a468018ef032be73"
+      "bytes": 9561,
+      "sha256": "513d746ced056003fbc152f6a4257d5e260331bd7216fd45a11ad2d0effe40a9"
     },
     {
       "path": "Source/GVL_Filter.var",
@@ -135,5 +155,13 @@
       "sha256": "3022d012ca5d93e3b41bedf570da9a761d014b235d45d241aaab7372712f9f4f"
     }
   ],
-  "public_release_note": "Full archive omitted due to bundled third-party compiled libraries; download dependencies separately. Exact tested .project provided. No independently executed fresh native restore."
+  "public_release_note": "Full archive omitted due to bundled third-party compiled libraries; download dependencies separately. Exact tested .project provided. No independently executed fresh native restore.",
+  "native_gui_evidence_2026_12_28": {
+    "capture_count": 4,
+    "dimensions": "1920x1080",
+    "target": "isolated software simulation",
+    "healthy": "Run TRUE, both service TRUE, DP 12.0 kPa",
+    "estop": "state 90, fault 101, Run FALSE, route/pump commands FALSE",
+    "shutdown": "stopped and logged out"
+  }
 }

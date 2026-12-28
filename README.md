@@ -17,7 +17,7 @@ Native IEC 61131-3 **Ladder Diagram** project for condition-triggered regenerati
 | Native Visualization | 77 Main_HMI elements created |
 | Trace | 8 variables configured; native Trace UI acquisition not independently captured |
 | WebVisu | Retained native manager; live browser controls not independently verified |
-| Native GUI screenshots | Unavailable: unrelated old SEIYTRON recovery dialog blocked offline editor, which was closed without choosing a recovery action |
+| Native GUI screenshots | Four authentic native CODESYS editor/runtime captures (28 December 2026). [Gallery](#native-screenshot-gallery). |
 | Public restore source | Exact native .project and PLCopen export included; fresh restore not independently executed |
 
 ## Architecture
@@ -64,6 +64,15 @@ Separate service, isolation, wash and rinse feedback inputs are not copied from 
 
 This graph uses actual PLC variable samples read by the CODESYS native scripting API. It is not a runtime screenshot or native Trace capture.
 
+## Native screenshot gallery
+
+Actual CODESYS V3.5 SP22 Patch 5 editor and Main_HMI captures on 28 December 2026, using an isolated copy of the exact native project. START at 12.0 kPa resulted in Run TRUE and both service states TRUE. Simulated E-STOP produced state 90, fault 101, Run FALSE and all route/pump commands FALSE. The simulation was stopped and logged out. These focused observations supplement, not rerun or replace, the historical 22-case native simulator test suite. These images are not WebVisu or physical equipment. The captured JPEG bytes are unchanged.
+
+| Native editor | Native HMI |
+|---|---|
+| [![LD state recognition](Documentation/Native_GUI_Evidence/Native_Ladder_01.jpg)](Documentation/Native_GUI_Evidence/Native_Ladder_01.jpg) | [![Healthy run](Documentation/Native_GUI_Evidence/Native_HMI_Healthy_Run.jpg)](Documentation/Native_GUI_Evidence/Native_HMI_Healthy_Run.jpg) |
+| [![LD permissive and run latch](Documentation/Native_GUI_Evidence/Native_Ladder_Interlocks.jpg)](Documentation/Native_GUI_Evidence/Native_Ladder_Interlocks.jpg) | [![Simulated E-STOP fault 101](Documentation/Native_GUI_Evidence/Native_HMI_Estop_101.jpg)](Documentation/Native_GUI_Evidence/Native_HMI_Estop_101.jpg) |
+
 ## Opening and running safely
 
 1. Open the native project in CODESYS V3.5 SP22 Patch 5 with matching device/library versions; install matching CODESYS Control Win V3 x64 device (3.5.22.50), Standard library 3.5.22.0, and Visualization 4.10.0.0 packages via official CODESYS channels, then select [Dual_Cell_Automatic_Filtration.project](CODESYS_Project/Dual_Cell_Automatic_Filtration.project) via File > Open Project.
@@ -89,7 +98,7 @@ Clone this repository or choose GitHub Code > Download ZIP. From the repository 
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\CODESYS_Project\Dual_Cell_Automatic_Filtration.project'
 ```
 
-The chart above is based on actual recorded native simulator samples; native editor/HMI screenshots are not available. No claim of field commissioning or process safety certification is made.
+The chart above is based on actual recorded native simulator samples; the separately dated editor/HMI screenshots show additional isolated simulation observations. No claim of field commissioning or process safety certification is made.
 
 ## License
 
